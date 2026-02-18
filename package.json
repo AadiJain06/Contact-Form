@@ -1,0 +1,14 @@
+{
+    "name": "contact-form-app",
+    "version": "1.0.0",
+    "description": "Full-stack Contact Form Application",
+    "scripts": {
+        "start": "node server/index.js",
+        "install:server": "cd server && npm install",
+        "install:client": "cd client && npm install",
+        "postinstall": "npm run install:server"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}

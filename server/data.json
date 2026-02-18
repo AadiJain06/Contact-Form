@@ -1,0 +1,22 @@
+{
+  "submissions": [
+    {
+      "id": 1,
+      "name": "aadi jain",
+      "email": "aadijainyt129@gmail.com",
+      "subject": "Technical Support",
+      "message": "How to call API ?",
+      "status": "resolved",
+      "createdAt": "2025-12-26T06:17:09.631Z"
+    },
+    {
+      "id": 2,
+      "name": "AADI JAIN",
+      "email": "ajdiy1@gmail.com",
+      "subject": "General Inquiry",
+      "message": "Hi got your message",
+      "status": "resolved",
+      "createdAt": "2026-02-17T09:04:10.781Z"
+    }
+  ]
+}
